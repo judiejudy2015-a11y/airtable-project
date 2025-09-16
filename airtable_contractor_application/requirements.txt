@@ -1,0 +1,7 @@
+pyairtable
+openai
+python-dotenv
+requests
+pydantic
+pytest
+loguru
